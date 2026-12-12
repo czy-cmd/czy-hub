@@ -138,7 +138,7 @@ button{font-family:inherit;border:none;cursor:pointer;background:none}
 .rank-list{max-width:720px;margin:0 auto}
 .rank-table{width:100%;border-collapse:collapse;background:var(--panel);
   border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
-.rank-table th,.rank-table td{padding:13px 16px;text-align:center;border-bottom:1px solid var(--line)}
+.rank-table th,.rank-table td{padding:9px 14px;text-align:center;border-bottom:1px solid var(--line)}
 .rank-table thead th{background:var(--brand);color:#fff;font-size:13px;font-weight:600;letter-spacing:1px}
 .rank-table tbody tr:last-child td{border-bottom:none}
 .rank-table tbody tr:hover{background:var(--brand-soft)}
@@ -147,6 +147,7 @@ button{font-family:inherit;border:none;cursor:pointer;background:none}
 .rank-table .td-flame{font-size:13px;font-weight:600;color:#E85A4F;white-space:nowrap}
 .rank-table .td-act{width:88px}
 .open-btn{
+  display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;
   padding:6px 18px;border-radius:18px;background:var(--brand);color:#fff;
   font-size:13px;letter-spacing:1px;transition:background .2s,transform .2s;
 }
