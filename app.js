@@ -235,8 +235,9 @@
         document.querySelectorAll(".side-item").forEach((b) => b.classList.remove("active"));
         btn.classList.add("active");
         const page = btn.dataset.page;
-        $("#page-web").classList.toggle("active", page === "web");
-        $("#page-about").classList.toggle("active", page === "about");
+        ["web", "rank", "about"].forEach((p) => {
+          $("#page-" + p).classList.toggle("active", page === p);
+        });
       });
     });
 

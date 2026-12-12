@@ -135,8 +135,6 @@ button{font-family:inherit;border:none;cursor:pointer;background:none}
 }
 
 /* 热度排名 */
-.rank{margin-top:34px}
-.rank-title{font-size:15px;font-weight:700;color:var(--ink);text-align:center;margin-bottom:14px;letter-spacing:1px}
 .rank-list{max-width:520px;margin:0 auto}
 .rank-row{
   display:flex;align-items:center;justify-content:center;gap:12px;
