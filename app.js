@@ -197,17 +197,17 @@
             a.addEventListener("click", () => window.open(lk.url, "_blank", "noopener"));
             linksWrap.appendChild(a);
           });
-        } else if (v.url) {
-          const a = document.createElement("span");
-          a.className = "v-link";
-          a.textContent = "前往";
-          a.addEventListener("click", () => window.open(v.url, "_blank", "noopener"));
-          linksWrap.appendChild(a);
         } else if (v.preview) {
           const a = document.createElement("span");
           a.className = "v-link pv";
           a.textContent = "查看";
           a.addEventListener("click", () => openPreview(v.url));
+          linksWrap.appendChild(a);
+        } else if (v.url) {
+          const a = document.createElement("span");
+          a.className = "v-link";
+          a.textContent = "前往";
+          a.addEventListener("click", () => window.open(v.url, "_blank", "noopener"));
           linksWrap.appendChild(a);
         }
         row.appendChild(linksWrap);
@@ -247,7 +247,8 @@
       if (e.target === $("#modal")) closeModal();
     });
 
-    $("#pv-close").addEventListener("click", () => {
+    $("#pv-think").addEventListener("click", closePreview);
+    $("#pv-go").addEventListener("click", () => {
       const u = previewUrl;
       closePreview();
       if (u) window.open(u, "_blank", "noopener");

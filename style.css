@@ -201,32 +201,43 @@ button{font-family:inherit;border:none;cursor:pointer;background:none}
 .v-link.pv{background:var(--brand-2)}
 .modal-foot{padding:12px 22px 18px;text-align:center;font-size:12px;color:var(--ink-3)}
 
-/* ============ 预览弹窗（极简 · PCL 式进出动画） ============ */
+/* ============ 预览弹窗（冬夜主题 · 进出动画） ============ */
 #preview-modal{
   position:fixed;inset:0;z-index:85;display:flex;align-items:center;justify-content:center;
-  background:rgba(29,43,41,.42);backdrop-filter:blur(2px);
+  background:rgba(7,11,20,.62);backdrop-filter:blur(3px);
   opacity:0;visibility:hidden;transition:opacity .22s var(--ease-out),visibility .22s;
 }
 #preview-modal.show{opacity:1;visibility:visible}
 .pv-card{
-  width:min(460px,92vw);padding:26px 28px 24px;border-radius:var(--radius);
-  background:var(--panel);border:1px solid var(--line);box-shadow:0 20px 60px rgba(29,43,41,.3);
-  color:var(--ink);
+  width:min(440px,92vw);padding:26px 28px 24px;border-radius:var(--radius);
+  background:linear-gradient(160deg,#101C30 0%,#1B2C48 100%);
+  border:1px solid #2A3B58;color:#DCE4F0;
+  box-shadow:0 22px 60px rgba(5,10,20,.55);
+  position:relative;overflow:hidden;
   transform:scale(.86) translateY(14px);transition:transform .34s var(--ease-back);
 }
 #preview-modal.show .pv-card{transform:scale(1) translateY(0)}
-.pv-head{display:flex;align-items:center;gap:12px;margin-bottom:16px}
-.pv-logo{font-size:26px;line-height:1}
-.pv-title{font-size:18px;font-weight:700;color:var(--brand);letter-spacing:.5px}
-.pv-sub{font-size:12px;color:var(--ink-3);margin-top:3px;letter-spacing:.5px}
-.pv-text{font-size:14px;line-height:1.9;color:var(--ink-2);word-break:break-word}
-.pv-btn{
-  margin-top:20px;width:100%;padding:12px;border-radius:var(--radius-s);
-  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
-  font-weight:600;font-size:14px;letter-spacing:2px;
-  box-shadow:0 6px 20px rgba(31,78,70,.25);transition:transform .2s var(--ease-out),box-shadow .2s;
+.pv-card::before{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.75;
+  background-image:
+    radial-gradient(1.5px 1.5px at 12% 22%, #fff 40%, transparent 41%),
+    radial-gradient(1px 1px at 78% 12%, #CFE4FF 40%, transparent 41%),
+    radial-gradient(1.5px 1.5px at 88% 66%, #fff 40%, transparent 41%),
+    radial-gradient(1px 1px at 30% 82%, #CFE4FF 40%, transparent 41%),
+    radial-gradient(1px 1px at 56% 30%, #fff 40%, transparent 41%);
 }
-.pv-btn:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(31,78,70,.32)}
+.pv-head{display:flex;align-items:center;gap:12px;margin-bottom:16px;position:relative}
+.pv-logo{font-size:26px;line-height:1}
+.pv-title{font-size:18px;font-weight:700;color:#F0F4FF;letter-spacing:.5px}
+.pv-sub{font-size:12px;color:#9FB4D8;margin-top:3px;letter-spacing:.5px}
+.pv-text{font-size:14px;line-height:1.9;color:#C8D4E6;word-break:break-word;position:relative}
+.pv-actions{display:flex;gap:12px;margin-top:22px;position:relative}
+.pv-btn{flex:1;padding:12px;border-radius:var(--radius-s);font-size:15px;font-weight:600;letter-spacing:2px;
+  transition:transform .2s var(--ease-out),box-shadow .2s,background .2s,color .2s}
+.pv-btn.ghost{background:transparent;color:#9FB4D8;border:1px solid #3A4E6E}
+.pv-btn.ghost:hover{background:rgba(255,255,255,.06);color:#E8EEF8}
+.pv-btn.go{background:linear-gradient(135deg,#E8C46A,#D9A94E);color:#3A2A0A;box-shadow:0 6px 20px rgba(232,196,106,.28)}
+.pv-btn.go:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(232,196,106,.36)}
 
 @media (max-width:1100px){
   .grid{grid-template-columns:repeat(3,1fr)}
