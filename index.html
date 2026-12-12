@@ -36,17 +36,36 @@
 
 <!-- ===== 主界面 ===== -->
 <div id="app">
-  <header class="app-head">
-    <div>
-      <span class="t">czy 转接站</span>
-      <span class="sub"> · 全部网页项目入口</span>
+  <aside class="sidebar">
+    <div class="side-brand">czy 转接站</div>
+    <nav class="side-nav">
+      <button class="side-item active" data-page="web">网页</button>
+      <button class="side-item" data-page="about">关于</button>
+    </nav>
+  </aside>
+  <section class="content">
+    <div class="page active" id="page-web">
+      <header class="page-head">
+        <span class="page-title">全部网页项目</span>
+        <span class="count" id="count"></span>
+      </header>
+      <div class="grid" id="list"></div>
     </div>
-    <span class="count" id="count"></span>
-  </header>
-  <main class="app-list" id="list"></main>
-  <footer class="app-foot">
-    © czy · 点击方块进入对应项目
-  </footer>
+    <div class="page" id="page-about">
+      <div class="about">
+        <h2>关于 czy 转接站</h2>
+        <p>这是 <strong>czy</strong> 的个人网页项目汇总页，收录了他所有公开的网页作品，按热度排序。</p>
+        <p>本站本身是一个纯导航转接站：点击方块即可跳转到对应项目，本身不运行任何内容、也不收集任何信息。</p>
+        <ul class="about-meta">
+          <li>作者：czy</li>
+          <li>项目数量：8 个</li>
+          <li>主题风格：极简 · 《班级 · 纪》配色</li>
+          <li>托管：GitHub Pages</li>
+        </ul>
+        <p class="about-note">如需再次阅读《用户协议》与《隐私协议》，点击右下角「重新查看协议」。</p>
+      </div>
+    </div>
+  </section>
   <button class="btn-review" id="btn-review">重新查看协议</button>
 </div>
 

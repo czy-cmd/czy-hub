@@ -9,6 +9,7 @@
   const PROJECTS = [
     {
       name: "码头 · 清夜",
+      rank: 47982,
       isNew: true,
       versions: ["1.0", "2.0"].map((v) => ({
         label: v,
@@ -16,19 +17,8 @@
       }))
     },
     {
-      name: "方块冲刺",
-      versions: [
-        { label: "2.1.5", links: [
-          { label: "GitHub", url: WP + "Cube-Dash/blob/main/%E6%96%B9%E5%9D%97%E5%86%B2%E5%88%BAv2.1.5/%E6%96%B9%E5%9D%97%E5%86%B2%E5%88%BA2.1.5.html" }
-        ]},
-        { label: "2.1.6", links: [
-          { label: "WorkBuddy", url: "https://wbapp-n26s0ofykrynokz16hzww7.app.workbuddy.host/?sharecode=JJBLGZKQ5U" },
-          { label: "GitHub", url: "https://czy-cmd.github.io/Cube-Dash/" }
-        ]}
-      ]
-    },
-    {
       name: "雾港",
+      rank: 39764,
       versions: [
         { label: "1.0", url: wugang("1.0") },
         { label: "2.0", url: wugang("2.0") },
@@ -40,16 +30,30 @@
       ]
     },
     {
+      name: "方块冲刺",
+      rank: 23980,
+      versions: [
+        { label: "2.1.5", links: [
+          { label: "GitHub", url: WP + "Cube-Dash/blob/main/%E6%96%B9%E5%9D%97%E5%86%B2%E5%88%BAv2.1.5/%E6%96%B9%E5%9D%97%E5%86%B2%E5%88%BA2.1.5.html" }
+        ]},
+        { label: "2.1.6", links: [
+          { label: "WorkBuddy", url: "https://wbapp-n26s0ofykrynokz16hzww7.app.workbuddy.host/?sharecode=JJBLGZKQ5U" },
+          { label: "GitHub", url: "https://czy-cmd.github.io/Cube-Dash/" }
+        ]}
+      ]
+    },
+    {
       name: "跃升计划",
+      rank: 21908,
       versions: ["1.0", "2.0", "2.1", "3.0", "3.1", "3.2", "4.0", "5.0"].map((v) => ({
         label: v,
         url: "https://czy-cmd.github.io/yuesheng-plan/" + v + "/"
       }))
     },
-    { name: "AXIOM", url: "https://czy-cmd.github.io/AXIOM-K4/" },
-    { name: "表扬信验证", url: "https://czy-cmd.github.io/midclass/" },
-    { name: "闪点协议", url: "https://czy-cmd.github.io/Flash-Point/" },
-    { name: "武士刃-丐版（非原创）", url: "https://czy-cmd.github.io/wushiren/" }
+    { name: "闪点协议", rank: 12000, url: "https://czy-cmd.github.io/Flash-Point/" },
+    { name: "AXIOM", rank: 7400, url: "https://czy-cmd.github.io/AXIOM-K4/" },
+    { name: "表扬信验证", rank: 4467, url: "https://czy-cmd.github.io/midclass/" },
+    { name: "武士刃-丐版（非原创）", rank: 3200, url: "https://czy-cmd.github.io/wushiren/" }
   ];
 
   const AGREED_KEY = "czyhub.agreed.v1";
@@ -104,7 +108,11 @@
       block.className = "block";
       const nm = document.createElement("div");
       nm.className = "nm";
-      nm.textContent = p.name;
+      nm.appendChild(document.createTextNode(p.name + " "));
+      const flame = document.createElement("span");
+      flame.className = "flame";
+      flame.textContent = "🔥 " + p.rank;
+      nm.appendChild(flame);
       block.appendChild(nm);
 
       if (p.isNew) {
@@ -196,6 +204,17 @@
     $("#modal").addEventListener("click", (e) => {
       if (e.target === $("#modal")) closeModal();
     });
+
+    document.querySelectorAll(".side-item").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".side-item").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        const page = btn.dataset.page;
+        $("#page-web").classList.toggle("active", page === "web");
+        $("#page-about").classList.toggle("active", page === "about");
+      });
+    });
+
     $("#btn-review").addEventListener("click", () => {
       $("#agreement").classList.add("show");
     });
