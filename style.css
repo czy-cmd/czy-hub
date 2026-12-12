@@ -90,6 +90,7 @@ button{font-family:inherit;border:none;cursor:pointer;background:none}
 .page-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:18px}
 .page-title{font-size:16px;font-weight:700;color:var(--ink);letter-spacing:1px}
 .page-head .count{font-size:12px;color:var(--ink-3)}
+.page-sub{font-size:13px;color:var(--ink-3);letter-spacing:.5px;margin:-8px 0 18px}
 
 /* 网格 */
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}

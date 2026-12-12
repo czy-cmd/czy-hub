@@ -54,6 +54,9 @@
         { label: "2.0", status: "修改中" }
       ]
     },
+    { name: "冬夜 · 造神计划", rank: 7900, author: "czy-cmd", isNew: true, versions: [
+      { label: "v0.0.1", status: "制作中" }
+    ]},
     { name: "AXIOM", rank: 7400, author: "czy-cmd", versions: [
       { label: "1.0", url: "https://czy-cmd.github.io/AXIOM-K4/" }
     ]},
@@ -62,9 +65,6 @@
     ]},
     { name: "武士刃-丐版", rank: 3200, author: "Xiaobei", versions: [
       { label: "1.0", url: "https://czy-cmd.github.io/wushiren/" }
-    ]},
-    { name: "冬夜 · 造神计划", rank: 0, author: "czy-cmd", isNew: true, versions: [
-      { label: "v0.0.1", status: "制作中" }
     ]}
   ];
 
