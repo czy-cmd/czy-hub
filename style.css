@@ -57,20 +57,9 @@ button{font-family:inherit;border:none;cursor:pointer;background:none}
 .ag-doc .em{color:var(--brand);font-weight:600}
 .ag-foot{
   position:absolute;left:0;right:0;bottom:0;background:linear-gradient(0deg,var(--bg) 60%,rgba(243,247,246,0));
-  padding:34px 24px 22px;display:flex;flex-direction:column;align-items:center;gap:14px;z-index:3;
+  padding:26px 24px 20px;display:flex;align-items:center;justify-content:center;z-index:3;
 }
-.ag-foot .tips{font-size:12px;color:var(--ink-3)}
-.ag-foot .tips.ok{color:var(--brand-2)}
-.ag-check{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--ink);cursor:pointer;user-select:none}
-.ag-check input{width:18px;height:18px;accent-color:var(--brand-2);cursor:pointer}
-.ag-btn{
-  width:min(320px,86vw);padding:14px;border-radius:var(--radius-s);
-  background:var(--line);color:var(--ink-3);font-size:16px;letter-spacing:2px;
-  transition:all .25s var(--ease-out);pointer-events:none;
-}
-.ag-btn.on{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
-  box-shadow:0 6px 20px rgba(31,78,70,.25);pointer-events:auto;cursor:pointer}
-.ag-btn.on:hover{transform:translateY(-2px)}
+.ag-consent{font-size:13px;color:var(--ink-2);letter-spacing:.5px}
 
 /* ============ 主界面 ============ */
 #app{position:fixed;inset:0;display:flex;opacity:0;visibility:hidden;
@@ -107,7 +96,7 @@ button{font-family:inherit;border:none;cursor:pointer;background:none}
 
 /* 方块卡片 */
 .block{
-  display:block;text-align:left;padding:18px 18px 16px;
+  display:block;width:100%;text-align:left;padding:18px 18px 16px;
   background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 100%);
   color:#fff;border-radius:var(--radius);box-shadow:var(--shadow);
   transition:transform .2s var(--ease-out),box-shadow .2s var(--ease-out);
@@ -120,10 +109,7 @@ button{font-family:inherit;border:none;cursor:pointer;background:none}
 }
 .block .nm{font-size:17px;font-weight:700;letter-spacing:.5px;line-height:1.35}
 .block .flame{font-size:13px;font-weight:600;opacity:.95;letter-spacing:0;margin-top:7px}
-.block .line{font-size:12.5px;opacity:.88;margin-top:9px;word-break:break-all;letter-spacing:.2px}
-.block .url{font-family:"Segoe UI",Consolas,monospace;font-size:12px;opacity:.8}
-.block .pick{display:inline-block;margin-top:9px;font-size:12.5px;opacity:.92;
-  border:1px solid rgba(255,255,255,.55);border-radius:20px;padding:2px 12px}
+.block .author{font-size:12.5px;opacity:.92;margin-top:8px;letter-spacing:.2px}
 .block .sticker-new{
   position:absolute;top:10px;right:12px;z-index:2;
   width:40px;height:40px;border-radius:50%;
@@ -160,15 +146,14 @@ button{font-family:inherit;border:none;cursor:pointer;background:none}
 .about p{font-size:14px;line-height:1.9;color:var(--ink-2);margin:8px 0}
 .about .about-meta{margin:16px 0;padding:0;list-style:none}
 .about .about-meta li{font-size:14px;color:var(--ink-2);line-height:2}
-.about .about-note{margin-top:16px;color:var(--ink-3);font-size:13px}
-.btn-review{
-  position:fixed;right:18px;bottom:18px;z-index:5;
-  padding:11px 18px;border-radius:24px;
+.about-terms{
+  margin-top:20px;padding:12px 24px;border-radius:24px;
   background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
-  font-size:13px;letter-spacing:1px;box-shadow:0 6px 20px rgba(31,78,70,.3);
+  font-size:14px;letter-spacing:1px;box-shadow:0 6px 20px rgba(31,78,70,.3);
   transition:transform .2s var(--ease-out),box-shadow .2s;
 }
-.btn-review:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(31,78,70,.36)}
+.about-terms:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(31,78,70,.36)}
+.about-consent{margin-top:14px;color:var(--ink-3);font-size:13px;letter-spacing:.5px}
 
 /* ============ 版本选择弹窗 ============ */
 #modal{
@@ -195,8 +180,15 @@ button{font-family:inherit;border:none;cursor:pointer;background:none}
   transition:border-color .2s,background .2s,transform .2s;
 }
 .ver:hover{border-color:var(--brand-2);background:var(--brand-soft);transform:translateX(3px)}
+.ver.in-dev{border-style:dashed;background:var(--brand-soft)}
+.ver.in-dev:hover{transform:none;border-color:var(--warn)}
 .ver .v-label{font-size:16px;font-weight:700;color:var(--ink)}
 .ver .v-label small{font-weight:400;color:var(--ink-3);margin-left:6px;font-size:12px}
+.v-status{
+  font-size:12px;font-weight:600;padding:6px 13px;border-radius:20px;
+  background:var(--warn-soft);color:#9A6B0F;border:1px solid var(--warn);
+  letter-spacing:.5px;white-space:nowrap;
+}
 .ver .v-links{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
 .v-link{
   font-size:12.5px;padding:7px 14px;border-radius:20px;cursor:pointer;letter-spacing:.5px;

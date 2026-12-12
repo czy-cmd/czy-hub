@@ -11,12 +11,12 @@
 </head>
 <body>
 
-<!-- ===== 用户协议 & 隐私协议 签署页 ===== -->
+<!-- ===== 用户协议 & 隐私协议（查看页） ===== -->
 <div id="agreement">
   <div class="ag-head">
     <div class="ag-head-main">
-      <h1>协议确认</h1>
-      <p>首次使用前，请阅读并同意以下两份协议，滑动至底部后可勾选同意进入。</p>
+      <h1>用户协议 & 隐私协议</h1>
+      <p>请阅读以下两份协议。</p>
     </div>
     <button class="ag-close" id="ag-close" title="返回">×</button>
   </div>
@@ -25,12 +25,7 @@
     <article class="ag-doc" id="ag-privacy"></article>
   </div>
   <div class="ag-foot">
-    <div class="tips" id="ag-tips">请阅读到底部后再勾选</div>
-    <label class="ag-check">
-      <input type="checkbox" id="ag-check" disabled>
-      我已阅读并同意《用户协议》与《隐私协议》
-    </label>
-    <button class="ag-btn" id="ag-btn" disabled>同意并进入</button>
+    <p class="ag-consent">使用该项目即代表您同意该协议</p>
   </div>
 </div>
 
@@ -65,15 +60,15 @@
         <p>本站本身是一个纯导航转接站：点击方块即可跳转到对应项目，本身不运行任何内容、也不收集任何信息。</p>
         <ul class="about-meta">
           <li>作者：czy</li>
-          <li>项目数量：8 个</li>
+          <li>项目数量：9 个</li>
           <li>主题风格：极简 · 《班级 · 纪》配色</li>
           <li>托管：GitHub Pages</li>
         </ul>
-        <p class="about-note">如需再次阅读《用户协议》与《隐私协议》，点击右下角「重新查看协议」。</p>
+        <button class="about-terms" id="about-terms">查看《用户协议》与《隐私协议》</button>
+        <p class="about-consent">使用该项目即代表您同意该协议</p>
       </div>
     </div>
   </section>
-  <button class="btn-review" id="btn-review">重新查看协议</button>
 </div>
 
 <!-- ===== 版本选择弹窗 ===== -->
@@ -84,7 +79,7 @@
       <span class="modal-close" title="关闭">×</span>
     </div>
     <div class="modal-body" id="modal-body"></div>
-    <div class="modal-foot">点击版本进入对应网页</div>
+    <div class="modal-foot">点击版本进入对应网页，标签项表示尚未发布</div>
   </div>
 </div>
 
