@@ -108,12 +108,13 @@
       block.className = "block";
       const nm = document.createElement("div");
       nm.className = "nm";
-      nm.appendChild(document.createTextNode(p.name + " "));
-      const flame = document.createElement("span");
+      nm.textContent = p.name;
+      block.appendChild(nm);
+
+      const flame = document.createElement("div");
       flame.className = "flame";
       flame.textContent = "🔥 " + p.rank;
-      nm.appendChild(flame);
-      block.appendChild(nm);
+      block.appendChild(flame);
 
       if (p.isNew) {
         const st = document.createElement("span");
@@ -142,6 +143,29 @@
         block.rel = "noopener";
       }
       list.appendChild(block);
+    });
+  }
+
+  function renderRank() {
+    const list = $("#rank-list");
+    if (!list) return;
+    list.innerHTML = "";
+    PROJECTS.forEach((p, i) => {
+      const row = document.createElement("div");
+      row.className = "rank-row";
+      const idx = document.createElement("span");
+      idx.className = "rank-idx";
+      idx.textContent = i + 1;
+      const nm = document.createElement("span");
+      nm.className = "rank-name";
+      nm.textContent = p.name;
+      const fl = document.createElement("span");
+      fl.className = "flame";
+      fl.textContent = "🔥 " + p.rank;
+      row.appendChild(idx);
+      row.appendChild(nm);
+      row.appendChild(fl);
+      list.appendChild(row);
     });
   }
 
@@ -198,6 +222,7 @@
       $("#ag-privacy").innerHTML = window.TERMS.privacy;
     }
     renderBlocks();
+    renderRank();
     bindAgreement();
 
     $(".modal-close").addEventListener("click", closeModal);
