@@ -150,23 +150,53 @@
     const list = $("#rank-list");
     if (!list) return;
     list.innerHTML = "";
-    PROJECTS.forEach((p, i) => {
-      const row = document.createElement("div");
-      row.className = "rank-row";
-      const idx = document.createElement("span");
-      idx.className = "rank-idx";
-      idx.textContent = i + 1;
-      const nm = document.createElement("span");
-      nm.className = "rank-name";
-      nm.textContent = p.name;
-      const fl = document.createElement("span");
-      fl.className = "flame";
-      fl.textContent = "🔥 " + p.rank;
-      row.appendChild(idx);
-      row.appendChild(nm);
-      row.appendChild(fl);
-      list.appendChild(row);
+
+    const table = document.createElement("table");
+    table.className = "rank-table";
+
+    const thead = document.createElement("thead");
+    const hr = document.createElement("tr");
+    ["排名", "项目", "热度", ""].forEach((h) => {
+      const th = document.createElement("th");
+      th.textContent = h;
+      hr.appendChild(th);
     });
+    thead.appendChild(hr);
+    table.appendChild(thead);
+
+    const tbody = document.createElement("tbody");
+    PROJECTS.forEach((p, i) => {
+      const tr = document.createElement("tr");
+      const tdIdx = document.createElement("td");
+      tdIdx.className = "td-idx";
+      tdIdx.textContent = i + 1;
+      const tdName = document.createElement("td");
+      tdName.className = "td-name";
+      tdName.textContent = p.name;
+      const tdFlame = document.createElement("td");
+      tdFlame.className = "td-flame";
+      tdFlame.textContent = "🔥 " + p.rank;
+      const tdAct = document.createElement("td");
+      tdAct.className = "td-act";
+      const btn = document.createElement("button");
+      btn.className = "open-btn";
+      btn.textContent = "打开";
+      btn.addEventListener("click", () => {
+        if (p.versions) {
+          openModal(p);
+        } else {
+          window.open(p.url, "_blank", "noopener");
+        }
+      });
+      tdAct.appendChild(btn);
+      tr.appendChild(tdIdx);
+      tr.appendChild(tdName);
+      tr.appendChild(tdFlame);
+      tr.appendChild(tdAct);
+      tbody.appendChild(tr);
+    });
+    table.appendChild(tbody);
+    list.appendChild(table);
   }
 
   /* ---------- 版本选择弹窗 ---------- */
