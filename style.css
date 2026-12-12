@@ -198,47 +198,35 @@ button{font-family:inherit;border:none;cursor:pointer;background:none}
 .v-link:hover{background:var(--brand-2);transform:translateY(-1px)}
 .v-link.wb{background:#1F4E46}
 .v-link.gh{background:#2E9E8B}
-.v-link.pv{background:#3BC74D;color:#081208}
+.v-link.pv{background:var(--brand-2)}
 .modal-foot{padding:12px 22px 18px;text-align:center;font-size:12px;color:var(--ink-3)}
 
-/* ============ 预览弹窗（PCL 风格） ============ */
+/* ============ 预览弹窗（极简 · PCL 式进出动画） ============ */
 #preview-modal{
   position:fixed;inset:0;z-index:85;display:flex;align-items:center;justify-content:center;
-  background:rgba(8,10,8,.78);backdrop-filter:blur(2px);
-  opacity:0;visibility:hidden;transition:opacity .3s var(--ease-out),visibility .3s;
+  background:rgba(29,43,41,.42);backdrop-filter:blur(2px);
+  opacity:0;visibility:hidden;transition:opacity .22s var(--ease-out),visibility .22s;
 }
 #preview-modal.show{opacity:1;visibility:visible}
 .pv-card{
-  width:min(470px,92vw);padding:24px 26px 22px;border-radius:14px;
-  background:#151515;border:2px solid #3BC74D;color:#d8d8d8;
-  box-shadow:0 0 0 4px #0a0a0a,0 26px 64px rgba(0,0,0,.6);
-  font-family:"Consolas","Courier New","Microsoft YaHei",monospace;
-  transform:scale(.94) translateY(10px);transition:transform .3s var(--ease-back);
+  width:min(460px,92vw);padding:26px 28px 24px;border-radius:var(--radius);
+  background:var(--panel);border:1px solid var(--line);box-shadow:0 20px 60px rgba(29,43,41,.3);
+  color:var(--ink);
+  transform:scale(.86) translateY(14px);transition:transform .34s var(--ease-back);
 }
 #preview-modal.show .pv-card{transform:scale(1) translateY(0)}
 .pv-head{display:flex;align-items:center;gap:12px;margin-bottom:16px}
-.pv-logo{
-  width:44px;height:44px;flex-shrink:0;display:flex;align-items:center;justify-content:center;
-  font-size:22px;background:#202020;border:2px solid #3BC74D;border-radius:9px;
-  animation:pv-pulse 1.6s ease-in-out infinite;
-}
-@keyframes pv-pulse{0%,100%{box-shadow:0 0 0 0 rgba(59,199,77,0)}50%{box-shadow:0 0 0 6px rgba(59,199,77,.15)}}
-.pv-title{font-size:18px;font-weight:700;color:#55FF55;letter-spacing:1px;text-shadow:0 0 8px rgba(85,255,85,.35)}
-.pv-sub{font-size:12px;color:#9bb39b;letter-spacing:.5px;margin-top:3px}
-.pv-bar{height:10px;background:#1f1f1f;border:1px solid #333;border-radius:5px;overflow:hidden;position:relative;margin-bottom:16px}
-.pv-fill{
-  position:absolute;top:0;left:0;height:100%;width:42%;
-  background:repeating-linear-gradient(90deg,#3BC74D 0 14px,#55FF55 14px 28px);
-  animation:pv-load 1.3s linear infinite;
-}
-@keyframes pv-load{0%{left:-42%}100%{left:100%}}
-.pv-text{font-size:13.5px;line-height:1.9;color:#cfcfcf;word-break:break-word;letter-spacing:.2px}
+.pv-logo{font-size:26px;line-height:1}
+.pv-title{font-size:18px;font-weight:700;color:var(--brand);letter-spacing:.5px}
+.pv-sub{font-size:12px;color:var(--ink-3);margin-top:3px;letter-spacing:.5px}
+.pv-text{font-size:14px;line-height:1.9;color:var(--ink-2);word-break:break-word}
 .pv-btn{
-  margin-top:20px;width:100%;padding:12px;border-radius:8px;
-  background:#3BC74D;color:#081208;font-weight:700;font-size:14px;letter-spacing:2px;
-  font-family:inherit;transition:filter .2s;
+  margin-top:20px;width:100%;padding:12px;border-radius:var(--radius-s);
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  font-weight:600;font-size:14px;letter-spacing:2px;
+  box-shadow:0 6px 20px rgba(31,78,70,.25);transition:transform .2s var(--ease-out),box-shadow .2s;
 }
-.pv-btn:hover{filter:brightness(1.12)}
+.pv-btn:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(31,78,70,.32)}
 
 @media (max-width:1100px){
   .grid{grid-template-columns:repeat(3,1fr)}

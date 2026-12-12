@@ -55,7 +55,7 @@
       ]
     },
     { name: "冬夜 · 造神计划", rank: 7900, author: "czy-cmd", isNew: true, versions: [
-      { label: "预览：v0.0.1 - snapshot 1", preview: true },
+      { label: "预览：v0.0.1 - snapshot 1", preview: true, url: "https://czy-cmd.github.io/winter-god/1.0-test/" },
       { label: "1.0", status: "制作中" }
     ]},
     { name: "AXIOM", rank: 7400, author: "czy-cmd", versions: [
@@ -207,7 +207,7 @@
           const a = document.createElement("span");
           a.className = "v-link pv";
           a.textContent = "查看";
-          a.addEventListener("click", () => openPreview());
+          a.addEventListener("click", () => openPreview(v.url));
           linksWrap.appendChild(a);
         }
         row.appendChild(linksWrap);
@@ -222,7 +222,10 @@
     $("#modal").classList.remove("show");
   }
 
-  function openPreview() {
+  let previewUrl = "";
+
+  function openPreview(url) {
+    previewUrl = url || "";
     $("#preview-modal").classList.add("show");
   }
 
@@ -244,7 +247,11 @@
       if (e.target === $("#modal")) closeModal();
     });
 
-    $("#pv-close").addEventListener("click", closePreview);
+    $("#pv-close").addEventListener("click", () => {
+      const u = previewUrl;
+      closePreview();
+      if (u) window.open(u, "_blank", "noopener");
+    });
     $("#preview-modal").addEventListener("click", (e) => {
       if (e.target === $("#preview-modal")) closePreview();
     });
