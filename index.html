@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>czy 转接站</title>
+<meta name="description" content="czy 的全部网页项目转接站：方块冲刺、雾港、跃升计划、码头·清夜等作品入口汇总。">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== 用户协议 & 隐私协议 签署页 ===== -->
+<div id="agreement">
+  <div class="ag-head">
+    <div class="ag-head-main">
+      <h1>协议确认</h1>
+      <p>首次使用前，请阅读并同意以下两份协议，滑动至底部后可勾选同意进入。</p>
+    </div>
+    <button class="ag-close" id="ag-close" title="返回">×</button>
+  </div>
+  <div class="ag-scroll">
+    <article class="ag-doc" id="ag-user"></article>
+    <article class="ag-doc" id="ag-privacy"></article>
+  </div>
+  <div class="ag-foot">
+    <div class="tips" id="ag-tips">请阅读到底部后再勾选</div>
+    <label class="ag-check">
+      <input type="checkbox" id="ag-check" disabled>
+      我已阅读并同意《用户协议》与《隐私协议》
+    </label>
+    <button class="ag-btn" id="ag-btn" disabled>同意并进入</button>
+  </div>
+</div>
+
+<!-- ===== 主界面 ===== -->
+<div id="app">
+  <header class="app-head">
+    <div>
+      <span class="t">czy 转接站</span>
+      <span class="sub"> · 全部网页项目入口</span>
+    </div>
+    <span class="count" id="count"></span>
+  </header>
+  <main class="app-list" id="list"></main>
+  <footer class="app-foot">
+    © czy · 点击方块进入对应项目
+  </footer>
+  <button class="btn-review" id="btn-review">重新查看协议</button>
+</div>
+
+<!-- ===== 版本选择弹窗 ===== -->
+<div id="modal">
+  <div class="modal-card">
+    <div class="modal-head">
+      <span class="t" id="modal-title"></span>
+      <span class="modal-close" title="关闭">×</span>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+    <div class="modal-foot">点击版本进入对应网页</div>
+  </div>
+</div>
+
+<script src="terms.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
