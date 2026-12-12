@@ -55,7 +55,8 @@
       ]
     },
     { name: "冬夜 · 造神计划", rank: 7900, author: "czy-cmd", isNew: true, versions: [
-      { label: "v0.0.1", status: "制作中" }
+      { label: "预览：v0.0.1 - snapshot 1", preview: true },
+      { label: "1.0", status: "制作中" }
     ]},
     { name: "AXIOM", rank: 7400, author: "czy-cmd", versions: [
       { label: "1.0", url: "https://czy-cmd.github.io/AXIOM-K4/" }
@@ -202,6 +203,12 @@
           a.textContent = "前往";
           a.addEventListener("click", () => window.open(v.url, "_blank", "noopener"));
           linksWrap.appendChild(a);
+        } else if (v.preview) {
+          const a = document.createElement("span");
+          a.className = "v-link pv";
+          a.textContent = "查看";
+          a.addEventListener("click", () => openPreview());
+          linksWrap.appendChild(a);
         }
         row.appendChild(linksWrap);
       }
@@ -213,6 +220,14 @@
 
   function closeModal() {
     $("#modal").classList.remove("show");
+  }
+
+  function openPreview() {
+    $("#preview-modal").classList.add("show");
+  }
+
+  function closePreview() {
+    $("#preview-modal").classList.remove("show");
   }
 
   /* ---------- 初始化 ---------- */
@@ -227,6 +242,11 @@
     $(".modal-close").addEventListener("click", closeModal);
     $("#modal").addEventListener("click", (e) => {
       if (e.target === $("#modal")) closeModal();
+    });
+
+    $("#pv-close").addEventListener("click", closePreview);
+    $("#preview-modal").addEventListener("click", (e) => {
+      if (e.target === $("#preview-modal")) closePreview();
     });
 
     document.querySelectorAll(".side-item").forEach((btn) => {
