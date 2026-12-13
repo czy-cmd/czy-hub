@@ -66,6 +66,9 @@
     ]},
     { name: "武士刃-丐版", rank: 3200, author: "Xiaobei", versions: [
       { label: "1.0", url: "https://czy-cmd.github.io/wushiren/" }
+    ]},
+    { name: "数据加密", rank: 2000, author: "czy-cmd", versions: [
+      { label: "1.0", url: "https://czy-cmd.github.io/encryption/" }
     ]}
   ];
 
