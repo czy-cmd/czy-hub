@@ -69,6 +69,9 @@
     ]},
     { name: "数据加密", rank: 2000, author: "czy-cmd", versions: [
       { label: "1.0", url: "https://czy-cmd.github.io/encryption/" }
+    ]},
+    { name: "气温曲线与降水量柱状图 · 分布类型判断", rank: 1742, author: "czy-cmd", versions: [
+      { label: "1.0", url: "https://czy-cmd.github.io/geography-test/" }
     ]}
   ];
 
