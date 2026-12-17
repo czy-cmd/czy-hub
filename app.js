@@ -54,6 +54,9 @@
         { label: "2.0", status: "修改中" }
       ]
     },
+    { name: "纸上生花", rank: 14342, author: "czy-cmd", versions: [
+      { label: "1.0", url: "https://czy-cmd.github.io/traditional-cuts/" }
+    ]},
     { name: "冬夜 · 造神计划", rank: 7900, author: "czy-cmd", isNew: true, versions: [
       { label: "预览：v0.0.1 - snapshot 1", preview: true, url: "https://czy-cmd.github.io/winter-god/1.0-test/" },
       { label: "1.0", status: "制作中" }
