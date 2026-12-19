@@ -8,11 +8,12 @@
 
   const PROJECTS = [
     {
-      name: "码头 · 清夜", rank: 51982, author: "czy-cmd", isNew: true,
+      name: "码头 · 清夜", rank: 51982, author: "czy-cmd", badge: "更",
       versions: [
         { label: "1.0", url: "https://czy-cmd.github.io/clean-night/1.0/" },
         { label: "2.0", url: "https://czy-cmd.github.io/clean-night/2.0/" },
-        { label: "3.0", url: "https://czy-cmd.github.io/clean-night/3.0/" }
+        { label: "3.0", url: "https://czy-cmd.github.io/clean-night/3.0/" },
+        { label: "4.0", status: "规划中" }
       ]
     },
     {
@@ -47,7 +48,7 @@
         url: "https://czy-cmd.github.io/yuesheng-plan/" + v + "/"
       })).concat([{ label: "6.0", status: "草案未通过" }])
     },
-    { name: "纸上生花", rank: 14742, author: "czy-cmd", versions: [
+    { name: "纸上生花", rank: 14742, author: "czy-cmd", badge: "新", versions: [
       { label: "1.0", url: "https://czy-cmd.github.io/traditional-cuts/" }
     ]},
     {
@@ -60,7 +61,7 @@
     { name: "武士刃-丐版", rank: 9200, author: "Xiaobei", versions: [
       { label: "1.0", url: "https://czy-cmd.github.io/wushiren/" }
     ]},
-    { name: "冬夜 · 造神计划", rank: 7900, author: "czy-cmd", isNew: true, versions: [
+    { name: "冬夜 · 造神计划", rank: 7900, author: "czy-cmd", versions: [
       { label: "预览：v0.0.1 - snapshot 1", preview: true, url: "https://czy-cmd.github.io/winter-god/1.0-test/" },
       { label: "1.0", status: "制作中" }
     ]},
@@ -117,10 +118,10 @@
       author.textContent = "作者：" + p.author;
       block.appendChild(author);
 
-      if (p.isNew) {
+      if (p.badge) {
         const st = document.createElement("span");
         st.className = "sticker-new";
-        st.textContent = "新";
+        st.textContent = p.badge;
         block.appendChild(st);
       }
 
