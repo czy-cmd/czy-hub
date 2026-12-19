@@ -8,7 +8,7 @@
 
   const PROJECTS = [
     {
-      name: "码头 · 清夜", rank: 51982, author: "czy-cmd", badge: "更",
+      name: "码头 · 清夜", rank: 51982, author: "czy-cmd", badge: "更新",
       versions: [
         { label: "1.0", url: "https://czy-cmd.github.io/clean-night/1.0/" },
         { label: "2.0", url: "https://czy-cmd.github.io/clean-night/2.0/" },
@@ -48,8 +48,11 @@
         url: "https://czy-cmd.github.io/yuesheng-plan/" + v + "/"
       })).concat([{ label: "6.0", status: "草案未通过" }])
     },
-    { name: "纸上生花", rank: 14742, author: "czy-cmd", badge: "新", versions: [
-      { label: "1.0", url: "https://czy-cmd.github.io/traditional-cuts/" }
+    { name: "纸上生花（信息课作业）", rank: 14742, author: "czy-cmd", versions: [
+      { label: "选端页", url: "https://czy-cmd.github.io/traditional-cuts/" },
+      { label: "1.0", url: "https://czy-cmd.github.io/traditional-cuts/1.0/" },
+      { label: "2.0", url: "https://czy-cmd.github.io/traditional-cuts/2.0/" },
+      { label: "3.0", url: "https://czy-cmd.github.io/traditional-cuts/3.0/" }
     ]},
     {
       name: "闪点协议", rank: 12000, author: "czy-cmd",
