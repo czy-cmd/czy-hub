@@ -52,7 +52,8 @@
       { label: "选端页", url: "https://czy-cmd.github.io/traditional-cuts/" },
       { label: "1.0", url: "https://czy-cmd.github.io/traditional-cuts/1.0/" },
       { label: "2.0", url: "https://czy-cmd.github.io/traditional-cuts/2.0/" },
-      { label: "3.0", url: "https://czy-cmd.github.io/traditional-cuts/3.0/" }
+      { label: "3.0", url: "https://czy-cmd.github.io/traditional-cuts/3.0/" },
+      { label: "4.0", url: "https://czy-cmd.github.io/traditional-cuts/4.0/" }
     ]},
     {
       name: "闪点协议", rank: 12000, author: "czy-cmd",
