@@ -8,15 +8,15 @@
 
   const PROJECTS = [
     {
-      name: "码头 · 清夜", rank: 47982, author: "czy-cmd", isNew: true,
+      name: "码头 · 清夜", rank: 51982, author: "czy-cmd", isNew: true,
       versions: [
         { label: "1.0", url: "https://czy-cmd.github.io/clean-night/1.0/" },
         { label: "2.0", url: "https://czy-cmd.github.io/clean-night/2.0/" },
-        { label: "3.0", status: "规划中" }
+        { label: "3.0", url: "https://czy-cmd.github.io/clean-night/3.0/" }
       ]
     },
     {
-      name: "雾港", rank: 39764, author: "czy-cmd",
+      name: "雾港", rank: 39464, author: "czy-cmd",
       versions: [
         { label: "1.0", url: wugang("1.0") },
         { label: "2.0", url: wugang("2.0") },
@@ -47,6 +47,9 @@
         url: "https://czy-cmd.github.io/yuesheng-plan/" + v + "/"
       })).concat([{ label: "6.0", status: "草案未通过" }])
     },
+    { name: "纸上生花", rank: 14742, author: "czy-cmd", versions: [
+      { label: "1.0", url: "https://czy-cmd.github.io/traditional-cuts/" }
+    ]},
     {
       name: "闪点协议", rank: 12000, author: "czy-cmd",
       versions: [
@@ -54,8 +57,8 @@
         { label: "2.0", status: "修改中" }
       ]
     },
-    { name: "纸上生花", rank: 14342, author: "czy-cmd", versions: [
-      { label: "1.0", url: "https://czy-cmd.github.io/traditional-cuts/" }
+    { name: "武士刃-丐版", rank: 9200, author: "Xiaobei", versions: [
+      { label: "1.0", url: "https://czy-cmd.github.io/wushiren/" }
     ]},
     { name: "冬夜 · 造神计划", rank: 7900, author: "czy-cmd", isNew: true, versions: [
       { label: "预览：v0.0.1 - snapshot 1", preview: true, url: "https://czy-cmd.github.io/winter-god/1.0-test/" },
@@ -67,17 +70,14 @@
     { name: "表扬信验证", rank: 4467, author: "czy-cmd", versions: [
       { label: "1.0", url: "https://czy-cmd.github.io/midclass/" }
     ]},
-    { name: "武士刃-丐版", rank: 3200, author: "Xiaobei", versions: [
-      { label: "1.0", url: "https://czy-cmd.github.io/wushiren/" }
-    ]},
-    { name: "“虚拟”读后闯关", rank: 3000, author: "czy-cmd", versions: [
+    { name: "“虚拟”读后闯关", rank: 2600, author: "czy-cmd", versions: [
       { label: "1.0", url: "https://czy-cmd.github.io/after-reading/" }
+    ]},
+    { name: "气温曲线与降水量柱状图 · 分布类型判断", rank: 2142, author: "czy-cmd", versions: [
+      { label: "1.0", url: "https://czy-cmd.github.io/geography-test/" }
     ]},
     { name: "数据加密", rank: 2000, author: "czy-cmd", versions: [
       { label: "1.0", url: "https://czy-cmd.github.io/encryption/" }
-    ]},
-    { name: "气温曲线与降水量柱状图 · 分布类型判断", rank: 1742, author: "czy-cmd", versions: [
-      { label: "1.0", url: "https://czy-cmd.github.io/geography-test/" }
     ]},
     { name: "HTML 速查手册", rank: 42, author: "czy-cmd", versions: [
       { label: "1.0", url: "https://czy-cmd.github.io/about-html5/" }
