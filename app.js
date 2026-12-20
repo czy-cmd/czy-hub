@@ -72,6 +72,9 @@
     { name: "AXIOM", rank: 7400, author: "czy-cmd", versions: [
       { label: "1.0", url: "https://czy-cmd.github.io/AXIOM-K4/" }
     ]},
+    { name: "极域脱控器下载", rank: 7000, author: "czy-cmd", versions: [
+      { label: "1.0", url: "https://czy-cmd.github.io/jiyu-closed/" }
+    ]},
     { name: "表扬信验证", rank: 4467, author: "czy-cmd", versions: [
       { label: "1.0", url: "https://czy-cmd.github.io/midclass/" }
     ]},
