@@ -8,12 +8,12 @@
 
   const PROJECTS = [
     {
-      name: "码头 · 清夜", rank: 51982, author: "czy-cmd", badge: "更新",
+      name: "码头 · 清夜", rank: 53982, author: "czy-cmd", badge: "更新",
       versions: [
         { label: "1.0", url: "https://czy-cmd.github.io/clean-night/1.0/" },
         { label: "2.0", url: "https://czy-cmd.github.io/clean-night/2.0/" },
         { label: "3.0", url: "https://czy-cmd.github.io/clean-night/3.0/" },
-        { label: "4.0", status: "规划中" }
+        { label: "4.0", url: "https://czy-cmd.github.io/clean-night/4.0/" }
       ]
     },
     {
