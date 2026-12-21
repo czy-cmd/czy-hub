@@ -48,12 +48,13 @@
         url: "https://czy-cmd.github.io/yuesheng-plan/" + v + "/"
       })).concat([{ label: "6.0", status: "草案未通过" }])
     },
-    { name: "纸上生花（信息课作业）", rank: 14742, author: "czy-cmd", versions: [
+    { name: "纸上生花（信息课作业）", rank: 19098, author: "czy-cmd", versions: [
       { label: "选端页", url: "https://czy-cmd.github.io/traditional-cuts/" },
       { label: "1.0", url: "https://czy-cmd.github.io/traditional-cuts/1.0/" },
       { label: "2.0", url: "https://czy-cmd.github.io/traditional-cuts/2.0/" },
       { label: "3.0", url: "https://czy-cmd.github.io/traditional-cuts/3.0/" },
-      { label: "4.0", url: "https://czy-cmd.github.io/traditional-cuts/4.0/" }
+      { label: "4.0", url: "https://czy-cmd.github.io/traditional-cuts/4.0/" },
+      { label: "5.0", url: "https://czy-cmd.github.io/traditional-cuts/5.0/" }
     ]},
     {
       name: "闪点协议", rank: 12000, author: "czy-cmd",
